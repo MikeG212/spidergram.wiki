@@ -3,7 +3,7 @@
 
 # API Endpoints
 ## `users`
-* `GET /api/users - returns all users
+* `GET /api/users` - returns all users
 * `GET /api/users/:id` - returns a specific user's information
 * `POST /api/users` - signs up a new user
 * `PATCH /api/users` - edits a user's information
