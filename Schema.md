@@ -12,7 +12,7 @@ column name     | data type | details
 `bio` | text    |
 
 * index on `email`
-* index on `session_token
+* index on `session_token`
 ---
 
 ## `posts`
