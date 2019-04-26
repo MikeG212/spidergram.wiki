@@ -1,9 +1,9 @@
+## Components
 * `Root`
   * `App`
     * `NavBar`
     * `Main Components`
-
-# Main
+## Main
 ## Auth  
    * `/login`
       * `SessionForm`
@@ -16,8 +16,8 @@
       * `ProfileComponent`
          * `UserPostIndex`
            * `PostShowIndexItem`
-    *`/users/:userId/edit`
-      * `ProfileForm`
+         * `/users/:userId/edit`
+           * `ProfileForm`
 ## Upload
    * `/upload`
       * `PostForm`
