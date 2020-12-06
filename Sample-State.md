@@ -5,7 +5,7 @@
         "1":{
             "id":"1",
             "username":"spiderMan",
-            "body":Great picture",
+            "body": "Great picture",
             "post_id":"1",
             "user_id":"1",
           }
